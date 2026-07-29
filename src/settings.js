@@ -6,7 +6,7 @@ import fs from "fs"
 global.botNumber = "" 
 
 global.owner = [
-["584242773183", "yosue </>", true],
+["51927174369", "yosue </>", true],
 ["51921826291"],
 ["523328418129"],
 ["573133374132"],
@@ -18,7 +18,7 @@ global.owner = [
 ]
 
 global.mods = []
-global.suittag = ["584242773183"] 
+global.suittag = ["51927174369"] 
 global.prems = []
 
 
